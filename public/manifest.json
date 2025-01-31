@@ -1,0 +1,14 @@
+{
+  "src/js/main.css": {
+    "file": "main.css",
+    "src": "src/js/main.css"
+  },
+  "src/js/main.js": {
+    "css": [
+      "main.css"
+    ],
+    "file": "main.js",
+    "isEntry": true,
+    "src": "src/js/main.js"
+  }
+}

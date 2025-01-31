@@ -1,0 +1,68 @@
+#Ignore project root
+silverstripe-cache/
+.env
+vendor
+.graphql-generated
+composer.lock
+auth.json
+error.log
+robots.txt
+.idea
+
+#Keep project root
+!.env.example
+!auth.json.example
+!behat.yml
+!composer.json
+!build.xml
+!LICENSE
+!phpunit.xml.dist
+!phpcs.xml.dist
+!web.config
+!.htaccess
+
+#ignore public folder
+public/_graphql/admin.types.graphql
+public/_resources/themes
+public/_resources/vendor
+
+#keep public folder
+!public/.htaccess
+!public/index.php
+!public/favicon.ico
+!public/web.config
+!public/_resources/.htaccess
+!public/assets/.htaccess
+!public/assets/web.config
+!public/assets/.gitignore
+!public/assets/error-404.html
+!public/assets/error-500.html
+
+#keep Buildfiles
+!public/main.css
+!public/main.js
+!public/manifest.json
+
+#ignore template
+themes/template/node_modules
+themes/template/dist
+themes/template/package-lock.json
+themes/simple
+
+
+#keep template
+!themes/template/templates
+!themes/template/webfonts
+!themes/template/javascript
+!themes/template/vite.config.js
+!themes/template/postcss.config.js
+!themes/template/tailwind.config.js
+!themes/template/composer.json
+!themes/template/package.json
+!themes/template/README.md
+
+#ignore homestead/vagrant
+Homestead.yaml
+after.sh
+Vagrantfile
+.vagrant

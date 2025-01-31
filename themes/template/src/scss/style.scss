@@ -1,0 +1,48 @@
+@use "sass:meta";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+//include global styles
+@include meta.load-css("global/global");
+
+//include block styles
+@include meta.load-css("blocks/block");
+
+//include components
+@include meta.load-css("components/header");
+@include meta.load-css("components/footer");
+
+/* ============ Global Styles ============ */
+@keyframes fade-in {
+    0%   {
+        transform: translateY(1%);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0%);
+        opacity: 100;
+    }
+}
+
+@keyframes fade-out {
+    0% {
+        opacity: 100;
+        transform: translateY(0%);
+    }
+    100%   {
+        transform: translateY(1%);
+        opacity: 0;
+    }
+}
+
+.active {
+    animation: fade-in ease-in-out .2s;
+    display: block;
+}
+
+.not-active {
+    animation: fade-out ease-in-out .2s;
+    display: none;
+}
+/* ============ Global Styles End// ============ */
