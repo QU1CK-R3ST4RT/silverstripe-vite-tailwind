@@ -1,4 +1,3 @@
-![](dima.png)
 ## Overview
 
 Base project folder for a Silverstripe Tailwind-vite project. <br>
